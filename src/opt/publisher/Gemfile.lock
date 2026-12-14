@@ -82,12 +82,12 @@ GEM
     google-protobuf (4.33.1-x86_64-linux-musl)
       bigdecimal
       rake (>= 13)
-    govuk_tech_docs (6.2.0)
+    govuk_tech_docs (6.6.1)
       autoprefixer-rails
       chronic
       concurrent-ruby
       csv
-      haml (~> 6.0)
+      haml (>= 6, < 8)
       middleman
       middleman-autoprefixer
       middleman-compass
@@ -268,7 +268,7 @@ PLATFORMS
   x86_64-linux-musl
 
 DEPENDENCIES
-  govuk_tech_docs (= 6.2.0)
+  govuk_tech_docs (= 6.6.1)
 
 BUNDLED WITH
   4.0.10
