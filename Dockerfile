@@ -19,8 +19,8 @@ WORKDIR /opt/publisher
 RUN <<EOF
 apk --update-cache --no-cache add \
   build-base==0.5-r3 \
-  git==2.52.0-r0 \
-  nodejs==24.14.1-r0
+  git==2.52.1-r0 \
+  nodejs==24.24.0-r0
 
 gem install bundler --version "${BUNDLER_VERSION}"
 

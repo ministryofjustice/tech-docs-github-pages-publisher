@@ -29,12 +29,12 @@ commandTests:
   - name: "git"
     command: "git"
     args: ["--version"]
-    expectedOutput: ["git version 2.52.0"]
+    expectedOutput: ["git version 2.52.1"]
 
   - name: "node"
     command: "node"
     args: ["--version"]
-    expectedOutput: ["v24.14.1"]
+    expectedOutput: ["v24.24.0"]
 
 fileExistenceTests:
   - name: "/opt/publisher/config.rb"
